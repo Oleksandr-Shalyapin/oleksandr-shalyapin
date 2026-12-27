@@ -1,10 +1,9 @@
 # Oleksandr Shalyapin — wdrożeniowiec AI
 
 Buduję prototypy agentów AI i automatyzacji obsługi zapytań dla firm
-usługowych i zarządzania najmem. Inżynier elektronik z doświadczeniem
-kierowniczym, operacyjnym i sprzedażowym.
+usługowych i zarządzania najmem. 
 
-Ukończone kursy Genius.Space: AI Specialist, AI Automatyzator,
+Ukończone kursy: AI Specialist, AI Automatyzator,
 tworzenie agentów AI, tworzenie chatbotów.
 
 ## Projekty
@@ -18,8 +17,8 @@ tworzenie agentów AI, tworzenie chatbotów.
   najemców i kandydatów, alerty pilnych usterek, raport tygodniowy.
 
 ## Umiejętności
-n8n · Python · JSON / webhooki / podstawy API · projektowanie promptów
+n8n · JSON / webhooki / podstawy API · projektowanie promptów
 i scenariuszy agentów · testowanie scenariuszy (zamówienie, reklamacja,
-oferta, status przesyłki) · szkolenie użytkowników
+oferta, status przesyłki) 
 
 Warszawa / praca zdalna · w pełni dyspozycyjny
