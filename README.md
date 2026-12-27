@@ -1,7 +1,6 @@
 # Oleksandr Shalyapin — wdrożeniowiec AI
 
-Buduję prototypy agentów AI i automatyzacji obsługi zapytań dla firm
-usługowych i zarządzania najmem. 
+Buduję prototypy agentów AI i automatyzacji obsługi zapytań dla firm. 
 
 Ukończone kursy: AI Specialist, AI Automatyzator,
 tworzenie agentów AI, tworzenie chatbotów.
